@@ -1,5 +1,5 @@
 Name:           mango
-Version:        0.19.11
+Version:        0.19.12
 Release:        1
 Summary:        Lightweight tiling Wayland compositor based on dwl and scenefx
 License:        GPL-3.0-or-later
