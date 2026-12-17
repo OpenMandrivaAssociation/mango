@@ -1,5 +1,5 @@
 Name:           mango
-Version:        0.19.15
+Version:        0.19.17
 Release:        1
 Summary:        Lightweight tiling Wayland compositor based on dwl and scenefx
 License:        GPL-3.0-or-later
@@ -26,6 +26,7 @@ BuildRequires:  pkgconfig(xcb)
 BuildRequires:  pkgconfig(xcb-icccm)
 BuildRequires:  pkgconfig(xcb-randr)
 %{?systemd_requires}
+Provides:	mangowm = %{EVRD}
 
 Recommends:     xdg-desktop-portal-wlr
 
